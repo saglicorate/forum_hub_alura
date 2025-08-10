@@ -1,0 +1,11 @@
+-- Migration para inserir dados iniciais (opcional)
+-- Remova ou comente as linhas abaixo antes de fazer deploy em produção
+-- 
+-- INSERT INTO usuarios (login, senha, nome, email, ativo, data_criacao, data_atualizacao) 
+-- VALUES ('admin', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVEFDa', 'Administrador', 'admin@forumhub.com', true, NOW(), NOW());
+-- 
+-- INSERT INTO topicos (titulo, mensagem, data_criacao, data_atualizacao, status, ativo, curso, autor_id) 
+-- VALUES 
+--     ('Como configurar Spring Security?', 'Estou tendo dificuldades para configurar o Spring Security com JWT. Alguém pode me ajudar?', NOW(), NOW(), 'ABERTO', true, 'Spring Boot', 1),
+--     ('Dúvida sobre Flyway', 'Como configurar o Flyway para migrações automáticas?', NOW(), NOW(), 'ABERTO', true, 'Banco de Dados', 1),
+--     ('Problema com JPA', 'Minhas entidades não estão sendo mapeadas corretamente. O que pode estar errado?', NOW(), NOW(), 'ABERTO', true, 'JPA/Hibernate', 1);
